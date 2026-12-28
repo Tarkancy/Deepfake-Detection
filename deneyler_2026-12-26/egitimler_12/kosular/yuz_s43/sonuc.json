@@ -1,0 +1,10 @@
+{
+ "kol": "yuz",
+ "tohum": 43,
+ "en_iyi_epoch": 3,
+ "epoch_sayisi": 7,
+ "esik": 0.6599999999999997,
+ "val_dengeli": 0.9734139995486586,
+ "val_auc_tta": 0.9959578394021054,
+ "vram_gb": 1.85697024
+}

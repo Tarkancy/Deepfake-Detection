@@ -1,0 +1,111 @@
+============================================================
+DEEPFAKE FACE-CROP CNN-LSTM EĞİTİMİ
+============================================================
+Cihaz: cuda | AMP: True | Batch: 16 | Pooling: mean
+GPU: NVIDIA GeForce RTX 4070 Laptop GPU
+Dataset oluşturuldu: data/processed/face_train_metadata.csv
+Kullanılabilir video: 4807
+Dataset oluşturuldu: data/processed/face_val_metadata.csv
+Kullanılabilir video: 1203
+Eğitim dağılımı -> Gerçek: 569 | Sahte: 4238
+Sınıf ağırlıkları: [4.224077224731445, 0.5671307444572449]
+Parametreler -> Toplam: 6,109,310 | Eğitilebilir: 5,800,650
+
+Epoch [01/12] (151.4s) | LR(cnn/head)=9.83e-05/2.95e-04
+  Train Loss: 0.5641 | Train Acc: 0.8583
+  Val Loss:   0.5554 | Acc: 0.9451 | BalAcc@0.5: 0.9414 | BestBalAcc@0.54: 0.9459
+  ROC-AUC -> Genel: 0.9864 | Celeb-real vs Fake: 0.9857 | YouTube-real vs Fake: 0.9879
+  Doğruluk -> Celeb-real: 0.9375 | YouTube-real: 0.9348 | Fake: 0.9463 | Real F1: 0.8012 | Fake F1: 0.9682
+  >>> EN İYİ MODEL KAYDEDİLDİ! (Seçim Skoru: 0.9860)
+
+Epoch [02/12] (74.1s) | LR(cnn/head)=9.34e-05/2.80e-04
+  Train Loss: 0.3985 | Train Acc: 0.9637
+  Val Loss:   0.5375 | Acc: 0.9518 | BalAcc@0.5: 0.9666 | BestBalAcc@0.42: 0.9713
+  ROC-AUC -> Genel: 0.9963 | Celeb-real vs Fake: 0.9960 | YouTube-real vs Fake: 0.9969
+  Doğruluk -> Celeb-real: 0.9896 | YouTube-real: 0.9783 | Fake: 0.9472 | Real F1: 0.8284 | Fake F1: 0.9720
+  >>> EN İYİ MODEL KAYDEDİLDİ! (Seçim Skoru: 0.9961)
+
+Epoch [03/12] (73.9s) | LR(cnn/head)=8.55e-05/2.56e-04
+  Train Loss: 0.3618 | Train Acc: 0.9773
+  Val Loss:   0.5104 | Acc: 0.9784 | BalAcc@0.5: 0.9664 | BestBalAcc@0.66: 0.9783
+  ROC-AUC -> Genel: 0.9955 | Celeb-real vs Fake: 0.9943 | YouTube-real vs Fake: 0.9980
+  Doğruluk -> Celeb-real: 0.9479 | YouTube-real: 0.9565 | Fake: 0.9821 | Real F1: 0.9122 | Fake F1: 0.9877
+  İyileşme yok (1/4)
+
+Epoch [04/12] (73.4s) | LR(cnn/head)=7.52e-05/2.25e-04
+  Train Loss: 0.3414 | Train Acc: 0.9846
+  Val Loss:   0.4776 | Acc: 0.9850 | BalAcc@0.5: 0.9671 | BestBalAcc@0.76: 0.9765
+  ROC-AUC -> Genel: 0.9967 | Celeb-real vs Fake: 0.9956 | YouTube-real vs Fake: 0.9990
+  Doğruluk -> Celeb-real: 0.9375 | YouTube-real: 0.9565 | Fake: 0.9906 | Real F1: 0.9371 | Fake F1: 0.9915
+  İyileşme yok (2/4)
+
+Epoch [05/12] (73.8s) | LR(cnn/head)=6.33e-05/1.89e-04
+  Train Loss: 0.3243 | Train Acc: 0.9915
+  Val Loss:   0.4744 | Acc: 0.9884 | BalAcc@0.5: 0.9660 | BestBalAcc@0.76: 0.9859
+  ROC-AUC -> Genel: 0.9986 | Celeb-real vs Fake: 0.9981 | YouTube-real vs Fake: 0.9996
+  Doğruluk -> Celeb-real: 0.9167 | YouTube-real: 0.9783 | Fake: 0.9953 | Real F1: 0.9500 | Fake F1: 0.9934
+  >>> EN İYİ MODEL KAYDEDİLDİ! (Seçim Skoru: 0.9983)
+
+Epoch [06/12] (73.5s) | LR(cnn/head)=5.05e-05/1.50e-04
+  Train Loss: 0.3226 | Train Acc: 0.9910
+  Val Loss:   0.4894 | Acc: 0.9834 | BalAcc@0.5: 0.9845 | BestBalAcc@0.32: 0.9873
+  ROC-AUC -> Genel: 0.9982 | Celeb-real vs Fake: 0.9985 | YouTube-real vs Fake: 0.9976
+  Doğruluk -> Celeb-real: 0.9896 | YouTube-real: 0.9783 | Fake: 0.9830 | Real F1: 0.9333 | Fake F1: 0.9905
+  >>> EN İYİ MODEL KAYDEDİLDİ! (Seçim Skoru: 0.9984)
+
+Epoch [07/12] (73.0s) | LR(cnn/head)=3.77e-05/1.12e-04
+  Train Loss: 0.3069 | Train Acc: 0.9948
+  Val Loss:   0.4919 | Acc: 0.9842 | BalAcc@0.5: 0.9727 | BestBalAcc@0.74: 0.9861
+  ROC-AUC -> Genel: 0.9975 | Celeb-real vs Fake: 0.9976 | YouTube-real vs Fake: 0.9972
+  Doğruluk -> Celeb-real: 0.9479 | YouTube-real: 0.9783 | Fake: 0.9877 | Real F1: 0.9347 | Fake F1: 0.9910
+  İyileşme yok (1/4)
+
+Epoch [08/12] (73.3s) | LR(cnn/head)=2.58e-05/7.58e-05
+  Train Loss: 0.3066 | Train Acc: 0.9969
+  Val Loss:   0.4837 | Acc: 0.9884 | BalAcc@0.5: 0.9904 | BestBalAcc@0.44: 0.9904
+  ROC-AUC -> Genel: 0.9986 | Celeb-real vs Fake: 0.9987 | YouTube-real vs Fake: 0.9984
+  Doğruluk -> Celeb-real: 1.0000 | YouTube-real: 0.9783 | Fake: 0.9877 | Real F1: 0.9527 | Fake F1: 0.9934
+  >>> EN İYİ MODEL KAYDEDİLDİ! (Seçim Skoru: 0.9987)
+
+Epoch [09/12] (73.7s) | LR(cnn/head)=1.55e-05/4.48e-05
+  Train Loss: 0.3047 | Train Acc: 0.9981
+  Val Loss:   0.4726 | Acc: 0.9925 | BalAcc@0.5: 0.9836 | BestBalAcc@0.80: 0.9889
+  ROC-AUC -> Genel: 0.9988 | Celeb-real vs Fake: 0.9988 | YouTube-real vs Fake: 0.9986
+  Doğruluk -> Celeb-real: 0.9688 | YouTube-real: 0.9783 | Fake: 0.9953 | Real F1: 0.9684 | Fake F1: 0.9958
+  >>> EN İYİ MODEL KAYDEDİLDİ! (Seçim Skoru: 0.9988)
+
+Epoch [10/12] (73.0s) | LR(cnn/head)=7.63e-06/2.10e-05
+  Train Loss: 0.3053 | Train Acc: 0.9971
+  Val Loss:   0.4749 | Acc: 0.9909 | BalAcc@0.5: 0.9796 | BestBalAcc@0.80: 0.9871
+  ROC-AUC -> Genel: 0.9985 | Celeb-real vs Fake: 0.9988 | YouTube-real vs Fake: 0.9977
+  Doğruluk -> Celeb-real: 0.9583 | YouTube-real: 0.9783 | Fake: 0.9943 | Real F1: 0.9614 | Fake F1: 0.9948
+  İyileşme yok (1/4)
+
+Epoch [11/12] (73.1s) | LR(cnn/head)=2.69e-06/6.09e-06
+  Train Loss: 0.2996 | Train Acc: 0.9990
+  Val Loss:   0.4744 | Acc: 0.9900 | BalAcc@0.5: 0.9821 | BestBalAcc@0.80: 0.9889
+  ROC-AUC -> Genel: 0.9988 | Celeb-real vs Fake: 0.9990 | YouTube-real vs Fake: 0.9984
+  Doğruluk -> Celeb-real: 0.9688 | YouTube-real: 0.9783 | Fake: 0.9925 | Real F1: 0.9583 | Fake F1: 0.9943
+  >>> EN İYİ MODEL KAYDEDİLDİ! (Seçim Skoru: 0.9989)
+
+Epoch [12/12] (73.6s) | LR(cnn/head)=1.00e-06/1.00e-06
+  Train Loss: 0.2975 | Train Acc: 0.9988
+  Val Loss:   0.4728 | Acc: 0.9917 | BalAcc@0.5: 0.9831 | BestBalAcc@0.78: 0.9868
+  ROC-AUC -> Genel: 0.9981 | Celeb-real vs Fake: 0.9988 | YouTube-real vs Fake: 0.9967
+  Doğruluk -> Celeb-real: 0.9688 | YouTube-real: 0.9783 | Fake: 0.9943 | Real F1: 0.9650 | Fake F1: 0.9953
+  İyileşme yok (1/4)
+
+============================================================
+FACE-CROP MODEL EĞİTİMİ TAMAMLANDI
+============================================================
+En iyi epoch:             11
+Genel ROC-AUC:            0.9988
+Celeb-real vs Fake AUC:   0.9990
+YouTube-real vs Fake AUC: 0.9984
+Balanced Acc @0.50:       0.9821
+Balanced Acc @0.80:       0.9889
+Celeb-real Recall:        0.9688
+YouTube-real Recall:      0.9783
+Fake Recall:              0.9925
+Kaydedilen model:         deneyler_2026-12-26\sure_olcumu\deneme_modeli.pth
+exit 127

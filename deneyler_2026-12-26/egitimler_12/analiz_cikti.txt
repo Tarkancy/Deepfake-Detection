@@ -1,0 +1,76 @@
+test {'sahte': 340, 'celeb': 108, 'yt': 70} küme: 124
+dogrulama {'sahte': 1061, 'celeb': 96, 'yt': 46} küme: 1203
+Holm: {'H1_fark': np.float64(0.001999000499750125), 'H3_fark': np.float64(0.013993003498250875)}
+          set                  kol                                        karsilastirma   deger  ga_alt  ga_ust      p
+0        test              maskeli                                                genel  0.6461  0.5997  0.6940    NaN
+1        test              maskeli                                                   yt  0.8611  0.8007  0.9123    NaN
+2        test              maskeli                                                celeb  0.5068  0.4607  0.5495    NaN
+3        test                  tam                                                genel  0.8955  0.8619  0.9270    NaN
+4        test                  tam                                                   yt  0.9624  0.9319  0.9865    NaN
+5        test                  tam                                                celeb  0.8522  0.8017  0.8961    NaN
+6        test                  yuz                                                genel  0.9913  0.9821  0.9981    NaN
+7        test                  yuz                                                   yt  0.9939  0.9821  0.9997    NaN
+8        test                  yuz                                                celeb  0.9897  0.9768  0.9985    NaN
+9        test              yuz_ort                                                genel  0.9973  0.9941  0.9995    NaN
+10       test              yuz_ort                                                   yt  0.9989  0.9966  1.0000    NaN
+11       test              yuz_ort                                                celeb  0.9964  0.9912  0.9996    NaN
+12       test              H1_fark                                                       0.3543  0.2821  0.4235 0.0010
+13       test              H3_fark                                                      -0.0060 -0.0132 -0.0008 0.0140
+14       test         yuz_eksi_tam                                                       0.0958  0.0655  0.1279 0.0010
+15       test              maskeli                               tohum42 genel/yt/celeb  0.6555  0.8733  0.5143    NaN
+16       test              maskeli                               tohum43 genel/yt/celeb  0.6668  0.8445  0.5516    NaN
+17       test              maskeli                               tohum44 genel/yt/celeb  0.6161  0.8655  0.4545    NaN
+18       test                  tam                               tohum42 genel/yt/celeb  0.8901  0.9571  0.8467    NaN
+19       test                  tam                               tohum43 genel/yt/celeb  0.8899  0.9607  0.8440    NaN
+20       test                  tam                               tohum44 genel/yt/celeb  0.9065  0.9693  0.8658    NaN
+21       test                  yuz                               tohum42 genel/yt/celeb  0.9872  0.9845  0.9889    NaN
+22       test                  yuz                               tohum43 genel/yt/celeb  0.9945  0.9974  0.9926    NaN
+23       test                  yuz                               tohum44 genel/yt/celeb  0.9923  0.9996  0.9875    NaN
+24       test              yuz_ort                               tohum42 genel/yt/celeb  0.9968  0.9996  0.9950    NaN
+25       test              yuz_ort                               tohum43 genel/yt/celeb  0.9984  0.9988  0.9981    NaN
+26       test              yuz_ort                               tohum44 genel/yt/celeb  0.9968  0.9982  0.9959    NaN
+27       test              maskeli  tohum42 doğruluk/gerçek duyarlılık/sahte duyarlılık  0.6950  0.4045  0.8471    NaN
+28       test              maskeli  tohum43 doğruluk/gerçek duyarlılık/sahte duyarlılık  0.6757  0.5618  0.7353    NaN
+29       test              maskeli  tohum44 doğruluk/gerçek duyarlılık/sahte duyarlılık  0.7220  0.2753  0.9559    NaN
+30       test                  tam  tohum42 doğruluk/gerçek duyarlılık/sahte duyarlılık  0.8127  0.7809  0.8294    NaN
+31       test                  tam  tohum43 doğruluk/gerçek duyarlılık/sahte duyarlılık  0.8224  0.7865  0.8412    NaN
+32       test                  tam  tohum44 doğruluk/gerçek duyarlılık/sahte duyarlılık  0.8398  0.7472  0.8882    NaN
+33       test                  yuz  tohum42 doğruluk/gerçek duyarlılık/sahte duyarlılık  0.9788  0.9607  0.9882    NaN
+34       test                  yuz  tohum43 doğruluk/gerçek duyarlılık/sahte duyarlılık  0.9710  0.9831  0.9647    NaN
+35       test                  yuz  tohum44 doğruluk/gerçek duyarlılık/sahte duyarlılık  0.9826  0.9719  0.9882    NaN
+36       test              yuz_ort  tohum42 doğruluk/gerçek duyarlılık/sahte duyarlılık  0.9865  0.9719  0.9941    NaN
+37       test              yuz_ort  tohum43 doğruluk/gerçek duyarlılık/sahte duyarlılık  0.9826  0.9551  0.9971    NaN
+38       test              yuz_ort  tohum44 doğruluk/gerçek duyarlılık/sahte duyarlılık  0.9826  0.9719  0.9882    NaN
+39       test  McNemar yuz-yuz_ort                    tohum42 yalnız a / yalnız b doğru  1.0000  5.0000     NaN 0.2188
+40       test  McNemar yuz-yuz_ort                    tohum43 yalnız a / yalnız b doğru  5.0000 11.0000     NaN 0.2101
+41       test  McNemar yuz-yuz_ort                    tohum44 yalnız a / yalnız b doğru  4.0000  4.0000     NaN 1.0000
+42       test      McNemar yuz-tam                    tohum42 yalnız a / yalnız b doğru 88.0000  2.0000     NaN 0.0000
+43       test      McNemar yuz-tam                    tohum43 yalnız a / yalnız b doğru 80.0000  3.0000     NaN 0.0000
+44       test      McNemar yuz-tam                    tohum44 yalnız a / yalnız b doğru 75.0000  1.0000     NaN 0.0000
+45  dogrulama              maskeli                                                genel  0.6327  0.5844  0.6826    NaN
+46  dogrulama              maskeli                                                   yt  0.9169  0.8688  0.9574    NaN
+47  dogrulama              maskeli                                                celeb  0.4966  0.4482  0.5493    NaN
+48  dogrulama                  tam                                                genel  0.9385  0.9164  0.9573    NaN
+49  dogrulama                  tam                                                   yt  0.9831  0.9611  0.9971    NaN
+50  dogrulama                  tam                                                celeb  0.9171  0.8855  0.9428    NaN
+51  dogrulama                  yuz                                                genel  0.9980  0.9965  0.9992    NaN
+52  dogrulama                  yuz                                                   yt  0.9978  0.9943  0.9997    NaN
+53  dogrulama                  yuz                                                celeb  0.9981  0.9967  0.9992    NaN
+54  dogrulama              yuz_ort                                                genel  0.9995  0.9990  0.9999    NaN
+55  dogrulama              yuz_ort                                                   yt  0.9992  0.9982  1.0000    NaN
+56  dogrulama              yuz_ort                                                celeb  0.9997  0.9992  1.0000    NaN
+57  dogrulama              H1_fark                                                       0.4203  0.3511  0.4877 0.0010
+58  dogrulama              H3_fark                                                      -0.0015 -0.0028 -0.0006 0.0020
+59  dogrulama         yuz_eksi_tam                                                       0.0595  0.0407  0.0813 0.0010
+60  dogrulama              maskeli                               tohum42 genel/yt/celeb  0.6434  0.9061  0.5175    NaN
+61  dogrulama              maskeli                               tohum43 genel/yt/celeb  0.6347  0.8896  0.5126    NaN
+62  dogrulama              maskeli                               tohum44 genel/yt/celeb  0.6202  0.9549  0.4597    NaN
+63  dogrulama                  tam                               tohum42 genel/yt/celeb  0.9412  0.9846  0.9205    NaN
+64  dogrulama                  tam                               tohum43 genel/yt/celeb  0.9425  0.9849  0.9222    NaN
+65  dogrulama                  tam                               tohum44 genel/yt/celeb  0.9317  0.9797  0.9087    NaN
+66  dogrulama                  yuz                               tohum42 genel/yt/celeb  0.9991  0.9988  0.9993    NaN
+67  dogrulama                  yuz                               tohum43 genel/yt/celeb  0.9960  0.9966  0.9956    NaN
+68  dogrulama                  yuz                               tohum44 genel/yt/celeb  0.9989  0.9981  0.9993    NaN
+69  dogrulama              yuz_ort                               tohum42 genel/yt/celeb  0.9995  0.9988  0.9999    NaN
+70  dogrulama              yuz_ort                               tohum43 genel/yt/celeb  0.9994  0.9992  0.9995    NaN
+71  dogrulama              yuz_ort                               tohum44 genel/yt/celeb  0.9997  0.9996  0.9997    NaN

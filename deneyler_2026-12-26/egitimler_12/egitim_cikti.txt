@@ -1,0 +1,213 @@
+--- 1/12 maskeli tohum 42 (deneme 1) 12:40
+Dataset oluşturuldu: deneyler_2026-12-26\egitimler_12\maskeli_train.csv
+Kullanılabilir video: 4807
+Dataset oluşturuldu: deneyler_2026-12-26\egitimler_12\maskeli_val.csv
+Kullanılabilir video: 1203
+Dataset oluşturuldu: deneyler_2026-12-26\egitimler_12\maskeli_test.csv
+Kullanılabilir video: 518
+[maskeli s42] epoch 1/12 241s kayıp=0.7425 val AUC=0.6476 celeb=0.5241 yt=0.9054 *
+[maskeli s42] epoch 2/12 57s kayıp=0.6816 val AUC=0.6441 celeb=0.4927 yt=0.9601
+[maskeli s42] epoch 3/12 58s kayıp=0.6534 val AUC=0.6278 celeb=0.4704 yt=0.9561
+[maskeli s42] epoch 4/12 57s kayıp=0.6336 val AUC=0.5813 celeb=0.3969 yt=0.9660
+[maskeli s42] epoch 5/12 57s kayıp=0.6297 val AUC=0.5606 celeb=0.3654 yt=0.9681
+[maskeli s42] KOSU BITTI en iyi epoch=1 val AUC(TTA)=0.6434
+--- 2/12 yuz_ort tohum 42 (deneme 1) 12:49
+Dataset oluşturuldu: data/processed/face_train_metadata.csv
+Kullanılabilir video: 4807
+Dataset oluşturuldu: data/processed/face_val_metadata.csv
+Kullanılabilir video: 1203
+Dataset oluşturuldu: data/processed/face_test_metadata.csv
+Kullanılabilir video: 518
+[yuz_ort s42] epoch 1/12 164s kayıp=0.5617 val AUC=0.9765 celeb=0.9706 yt=0.9887 *
+[yuz_ort s42] epoch 2/12 59s kayıp=0.4124 val AUC=0.9967 celeb=0.9964 yt=0.9975 *
+[yuz_ort s42] epoch 3/12 59s kayıp=0.3687 val AUC=0.9985 celeb=0.9984 yt=0.9989 *
+[yuz_ort s42] epoch 4/12 58s kayıp=0.3381 val AUC=0.9975 celeb=0.9973 yt=0.9978
+[yuz_ort s42] epoch 5/12 59s kayıp=0.3219 val AUC=0.9981 celeb=0.9982 yt=0.9980
+[yuz_ort s42] epoch 6/12 58s kayıp=0.3201 val AUC=0.9993 celeb=0.9993 yt=0.9993 *
+[yuz_ort s42] epoch 7/12 57s kayıp=0.3132 val AUC=0.9986 celeb=0.9990 yt=0.9978
+[yuz_ort s42] epoch 8/12 57s kayıp=0.3112 val AUC=0.9995 celeb=0.9998 yt=0.9989 *
+[yuz_ort s42] epoch 9/12 57s kayıp=0.3065 val AUC=0.9993 celeb=0.9995 yt=0.9990
+[yuz_ort s42] epoch 10/12 57s kayıp=0.3048 val AUC=0.9994 celeb=0.9996 yt=0.9991
+[yuz_ort s42] epoch 11/12 57s kayıp=0.3042 val AUC=0.9993 celeb=0.9995 yt=0.9989
+[yuz_ort s42] epoch 12/12 57s kayıp=0.3000 val AUC=0.9994 celeb=0.9996 yt=0.9991
+[yuz_ort s42] KOSU BITTI en iyi epoch=8 val AUC(TTA)=0.9995
+--- 3/12 tam tohum 42 (deneme 1) 13:03
+Dataset oluşturuldu: deneyler_2026-12-26\egitimler_12\tam_train.csv
+Kullanılabilir video: 4807
+Dataset oluşturuldu: deneyler_2026-12-26\egitimler_12\tam_val.csv
+Kullanılabilir video: 1203
+Dataset oluşturuldu: deneyler_2026-12-26\egitimler_12\tam_test.csv
+Kullanılabilir video: 518
+[tam s42] epoch 1/12 247s kayıp=0.6941 val AUC=0.8246 celeb=0.7570 yt=0.9655 *
+[tam s42] epoch 2/12 58s kayıp=0.5824 val AUC=0.8943 celeb=0.8585 yt=0.9690 *
+[tam s42] epoch 3/12 59s kayıp=0.5447 val AUC=0.9203 celeb=0.8988 yt=0.9652 *
+[tam s42] epoch 4/12 58s kayıp=0.5024 val AUC=0.9150 celeb=0.8806 yt=0.9870
+[tam s42] epoch 5/12 58s kayıp=0.4915 val AUC=0.9197 celeb=0.8910 yt=0.9794
+[tam s42] epoch 6/12 58s kayıp=0.4583 val AUC=0.9362 celeb=0.9145 yt=0.9817 *
+[tam s42] epoch 7/12 59s kayıp=0.4478 val AUC=0.9312 celeb=0.9067 yt=0.9823
+[tam s42] epoch 8/12 58s kayıp=0.4396 val AUC=0.9409 celeb=0.9207 yt=0.9830 *
+[tam s42] epoch 9/12 58s kayıp=0.4195 val AUC=0.9376 celeb=0.9151 yt=0.9847
+[tam s42] epoch 10/12 58s kayıp=0.4086 val AUC=0.9368 celeb=0.9138 yt=0.9849
+[tam s42] epoch 11/12 59s kayıp=0.3966 val AUC=0.9400 celeb=0.9187 yt=0.9845
+[tam s42] epoch 12/12 58s kayıp=0.3933 val AUC=0.9413 celeb=0.9211 yt=0.9834 *
+[tam s42] KOSU BITTI en iyi epoch=12 val AUC(TTA)=0.9412
+--- 4/12 yuz tohum 42 (deneme 1) 13:19
+Dataset oluşturuldu: data/processed/face_train_metadata.csv
+Kullanılabilir video: 4807
+Dataset oluşturuldu: data/processed/face_val_metadata.csv
+Kullanılabilir video: 1203
+Dataset oluşturuldu: data/processed/face_test_metadata.csv
+Kullanılabilir video: 518
+[yuz s42] epoch 1/12 135s kayıp=0.5600 val AUC=0.9922 celeb=0.9909 yt=0.9949 *
+[yuz s42] epoch 2/12 57s kayıp=0.4046 val AUC=0.9952 celeb=0.9955 yt=0.9945 *
+[yuz s42] epoch 3/12 58s kayıp=0.3696 val AUC=0.9971 celeb=0.9967 yt=0.9978 *
+[yuz s42] epoch 4/12 58s kayıp=0.3376 val AUC=0.9910 celeb=0.9876 yt=0.9981
+[yuz s42] epoch 5/12 57s kayıp=0.3256 val AUC=0.9989 celeb=0.9991 yt=0.9985 *
+[yuz s42] epoch 6/12 57s kayıp=0.3241 val AUC=0.9982 celeb=0.9978 yt=0.9990
+[yuz s42] epoch 7/12 57s kayıp=0.3153 val AUC=0.9986 celeb=0.9987 yt=0.9984
+[yuz s42] epoch 8/12 57s kayıp=0.3101 val AUC=0.9991 celeb=0.9993 yt=0.9987 *
+[yuz s42] epoch 9/12 57s kayıp=0.3050 val AUC=0.9929 celeb=0.9899 yt=0.9989
+[yuz s42] epoch 10/12 57s kayıp=0.3038 val AUC=0.9990 celeb=0.9989 yt=0.9991
+[yuz s42] epoch 11/12 57s kayıp=0.3019 val AUC=0.9990 celeb=0.9989 yt=0.9992
+[yuz s42] epoch 12/12 57s kayıp=0.2995 val AUC=0.9988 celeb=0.9987 yt=0.9992
+[yuz s42] KOSU BITTI en iyi epoch=8 val AUC(TTA)=0.9991
+--- 5/12 maskeli tohum 43 (deneme 1) 13:33
+Dataset oluşturuldu: deneyler_2026-12-26\egitimler_12\maskeli_train.csv
+Kullanılabilir video: 4807
+Dataset oluşturuldu: deneyler_2026-12-26\egitimler_12\maskeli_val.csv
+Kullanılabilir video: 1203
+Dataset oluşturuldu: deneyler_2026-12-26\egitimler_12\maskeli_test.csv
+Kullanılabilir video: 518
+[maskeli s43] epoch 1/12 143s kayıp=0.7442 val AUC=0.6338 celeb=0.5119 yt=0.8881 *
+[maskeli s43] epoch 2/12 58s kayıp=0.6888 val AUC=0.6284 celeb=0.4688 yt=0.9616
+[maskeli s43] epoch 3/12 57s kayıp=0.6564 val AUC=0.6110 celeb=0.4435 yt=0.9607
+[maskeli s43] epoch 4/12 57s kayıp=0.6339 val AUC=0.5817 celeb=0.3993 yt=0.9624
+[maskeli s43] epoch 5/12 57s kayıp=0.6199 val AUC=0.5585 celeb=0.3649 yt=0.9625
+[maskeli s43] KOSU BITTI en iyi epoch=1 val AUC(TTA)=0.6347
+--- 6/12 yuz_ort tohum 43 (deneme 1) 13:40
+Dataset oluşturuldu: data/processed/face_train_metadata.csv
+Kullanılabilir video: 4807
+Dataset oluşturuldu: data/processed/face_val_metadata.csv
+Kullanılabilir video: 1203
+Dataset oluşturuldu: data/processed/face_test_metadata.csv
+Kullanılabilir video: 518
+[yuz_ort s43] epoch 1/12 136s kayıp=0.5457 val AUC=0.9901 celeb=0.9910 yt=0.9881 *
+[yuz_ort s43] epoch 2/12 57s kayıp=0.3987 val AUC=0.9943 celeb=0.9931 yt=0.9967 *
+[yuz_ort s43] epoch 3/12 57s kayıp=0.3565 val AUC=0.9984 celeb=0.9983 yt=0.9987 *
+[yuz_ort s43] epoch 4/12 57s kayıp=0.3352 val AUC=0.9898 celeb=0.9900 yt=0.9895
+[yuz_ort s43] epoch 5/12 57s kayıp=0.3257 val AUC=0.9992 celeb=0.9991 yt=0.9994 *
+[yuz_ort s43] epoch 6/12 57s kayıp=0.3163 val AUC=0.9929 celeb=0.9899 yt=0.9991
+[yuz_ort s43] epoch 7/12 56s kayıp=0.3068 val AUC=0.9988 celeb=0.9987 yt=0.9990
+[yuz_ort s43] epoch 8/12 56s kayıp=0.3060 val AUC=0.9992 celeb=0.9992 yt=0.9992 *
+[yuz_ort s43] epoch 9/12 57s kayıp=0.3069 val AUC=0.9992 celeb=0.9993 yt=0.9990 *
+[yuz_ort s43] epoch 10/12 57s kayıp=0.3020 val AUC=0.9994 celeb=0.9995 yt=0.9993 *
+[yuz_ort s43] epoch 11/12 57s kayıp=0.3037 val AUC=0.9993 celeb=0.9994 yt=0.9992
+[yuz_ort s43] epoch 12/12 57s kayıp=0.3063 val AUC=0.9995 celeb=0.9995 yt=0.9994 *
+[yuz_ort s43] KOSU BITTI en iyi epoch=12 val AUC(TTA)=0.9994
+--- 7/12 tam tohum 43 (deneme 1) 13:54
+Dataset oluşturuldu: deneyler_2026-12-26\egitimler_12\tam_train.csv
+Kullanılabilir video: 4807
+Dataset oluşturuldu: deneyler_2026-12-26\egitimler_12\tam_val.csv
+Kullanılabilir video: 1203
+Dataset oluşturuldu: deneyler_2026-12-26\egitimler_12\tam_test.csv
+Kullanılabilir video: 518
+[tam s43] epoch 1/12 137s kayıp=0.6882 val AUC=0.8532 celeb=0.8048 yt=0.9541 *
+[tam s43] epoch 2/12 57s kayıp=0.5846 val AUC=0.9025 celeb=0.8701 yt=0.9703 *
+[tam s43] epoch 3/12 58s kayıp=0.5373 val AUC=0.9155 celeb=0.8874 yt=0.9741 *
+[tam s43] epoch 4/12 58s kayıp=0.4914 val AUC=0.9084 celeb=0.8770 yt=0.9738
+[tam s43] epoch 5/12 57s kayıp=0.4776 val AUC=0.9324 celeb=0.9089 yt=0.9816 *
+[tam s43] epoch 6/12 57s kayıp=0.4608 val AUC=0.9281 celeb=0.9017 yt=0.9832
+[tam s43] epoch 7/12 57s kayıp=0.4359 val AUC=0.9372 celeb=0.9170 yt=0.9792 *
+[tam s43] epoch 8/12 57s kayıp=0.4209 val AUC=0.9409 celeb=0.9216 yt=0.9812 *
+[tam s43] epoch 9/12 58s kayıp=0.4206 val AUC=0.9431 celeb=0.9237 yt=0.9838 *
+[tam s43] epoch 10/12 58s kayıp=0.4023 val AUC=0.9373 celeb=0.9154 yt=0.9831
+[tam s43] epoch 11/12 57s kayıp=0.3965 val AUC=0.9396 celeb=0.9188 yt=0.9829
+[tam s43] epoch 12/12 57s kayıp=0.4016 val AUC=0.9371 celeb=0.9151 yt=0.9830
+[tam s43] KOSU BITTI en iyi epoch=9 val AUC(TTA)=0.9425
+--- 8/12 yuz tohum 43 (deneme 1) 14:08
+Dataset oluşturuldu: data/processed/face_train_metadata.csv
+Kullanılabilir video: 4807
+Dataset oluşturuldu: data/processed/face_val_metadata.csv
+Kullanılabilir video: 1203
+Dataset oluşturuldu: data/processed/face_test_metadata.csv
+Kullanılabilir video: 518
+[yuz s43] epoch 1/12 158s kayıp=0.5525 val AUC=0.9870 celeb=0.9863 yt=0.9885 *
+[yuz s43] epoch 2/12 58s kayıp=0.3978 val AUC=0.9914 celeb=0.9909 yt=0.9923 *
+[yuz s43] epoch 3/12 57s kayıp=0.3545 val AUC=0.9955 celeb=0.9951 yt=0.9964 *
+[yuz s43] epoch 4/12 57s kayıp=0.3372 val AUC=0.9878 celeb=0.9869 yt=0.9896
+[yuz s43] epoch 5/12 57s kayıp=0.3294 val AUC=0.9831 celeb=0.9761 yt=0.9976
+[yuz s43] epoch 6/12 56s kayıp=0.3198 val AUC=0.9751 celeb=0.9674 yt=0.9911
+[yuz s43] epoch 7/12 57s kayıp=0.3083 val AUC=0.9776 celeb=0.9720 yt=0.9892
+[yuz s43] KOSU BITTI en iyi epoch=3 val AUC(TTA)=0.9960
+--- 9/12 maskeli tohum 44 (deneme 1) 14:17
+Dataset oluşturuldu: deneyler_2026-12-26\egitimler_12\maskeli_train.csv
+Kullanılabilir video: 4807
+Dataset oluşturuldu: deneyler_2026-12-26\egitimler_12\maskeli_val.csv
+Kullanılabilir video: 1203
+Dataset oluşturuldu: deneyler_2026-12-26\egitimler_12\maskeli_test.csv
+Kullanılabilir video: 518
+[maskeli s44] epoch 1/12 148s kayıp=0.7414 val AUC=0.6044 celeb=0.4620 yt=0.9015 *
+[maskeli s44] epoch 2/12 58s kayıp=0.6865 val AUC=0.6168 celeb=0.4535 yt=0.9575
+[maskeli s44] epoch 3/12 58s kayıp=0.6502 val AUC=0.6198 celeb=0.4589 yt=0.9555 *
+[maskeli s44] epoch 4/12 58s kayıp=0.6375 val AUC=0.5837 celeb=0.4061 yt=0.9543
+[maskeli s44] epoch 5/12 57s kayıp=0.6268 val AUC=0.5524 celeb=0.3607 yt=0.9526
+[maskeli s44] epoch 6/12 57s kayıp=0.6108 val AUC=0.5492 celeb=0.3543 yt=0.9560
+[maskeli s44] epoch 7/12 58s kayıp=0.6030 val AUC=0.5288 celeb=0.3258 yt=0.9524
+[maskeli s44] KOSU BITTI en iyi epoch=3 val AUC(TTA)=0.6202
+--- 10/12 yuz_ort tohum 44 (deneme 1) 14:27
+Dataset oluşturuldu: data/processed/face_train_metadata.csv
+Kullanılabilir video: 4807
+Dataset oluşturuldu: data/processed/face_val_metadata.csv
+Kullanılabilir video: 1203
+Dataset oluşturuldu: data/processed/face_test_metadata.csv
+Kullanılabilir video: 518
+[yuz_ort s44] epoch 1/12 143s kayıp=0.5301 val AUC=0.9875 celeb=0.9836 yt=0.9954 *
+[yuz_ort s44] epoch 2/12 57s kayıp=0.4035 val AUC=0.9912 celeb=0.9891 yt=0.9955 *
+[yuz_ort s44] epoch 3/12 57s kayıp=0.3530 val AUC=0.9974 celeb=0.9972 yt=0.9977 *
+[yuz_ort s44] epoch 4/12 56s kayıp=0.3390 val AUC=0.9982 celeb=0.9982 yt=0.9982 *
+[yuz_ort s44] epoch 5/12 57s kayıp=0.3239 val AUC=0.9985 celeb=0.9987 yt=0.9982 *
+[yuz_ort s44] epoch 6/12 57s kayıp=0.3166 val AUC=0.9995 celeb=0.9996 yt=0.9993 *
+[yuz_ort s44] epoch 7/12 57s kayıp=0.3117 val AUC=0.9991 celeb=0.9992 yt=0.9990
+[yuz_ort s44] epoch 8/12 57s kayıp=0.3033 val AUC=0.9991 celeb=0.9993 yt=0.9989
+[yuz_ort s44] epoch 9/12 59s kayıp=0.3018 val AUC=0.9992 celeb=0.9992 yt=0.9993
+[yuz_ort s44] epoch 10/12 59s kayıp=0.3025 val AUC=0.9993 celeb=0.9994 yt=0.9992
+[yuz_ort s44] KOSU BITTI en iyi epoch=6 val AUC(TTA)=0.9997
+--- 11/12 tam tohum 44 (deneme 1) 14:39
+Dataset oluşturuldu: deneyler_2026-12-26\egitimler_12\tam_train.csv
+Kullanılabilir video: 4807
+Dataset oluşturuldu: deneyler_2026-12-26\egitimler_12\tam_val.csv
+Kullanılabilir video: 1203
+Dataset oluşturuldu: deneyler_2026-12-26\egitimler_12\tam_test.csv
+Kullanılabilir video: 518
+[tam s44] epoch 1/12 155s kayıp=0.6931 val AUC=0.8418 celeb=0.7862 yt=0.9578 *
+[tam s44] epoch 2/12 60s kayıp=0.5820 val AUC=0.8899 celeb=0.8441 yt=0.9856 *
+[tam s44] epoch 3/12 61s kayıp=0.5360 val AUC=0.9096 celeb=0.8754 yt=0.9811 *
+[tam s44] epoch 4/12 61s kayıp=0.5068 val AUC=0.9173 celeb=0.8900 yt=0.9743 *
+[tam s44] epoch 5/12 61s kayıp=0.4875 val AUC=0.9200 celeb=0.8952 yt=0.9719 *
+[tam s44] epoch 6/12 61s kayıp=0.4686 val AUC=0.9296 celeb=0.9062 yt=0.9786 *
+[tam s44] epoch 7/12 60s kayıp=0.4530 val AUC=0.9282 celeb=0.9026 yt=0.9815
+[tam s44] epoch 8/12 80s kayıp=0.4294 val AUC=0.9235 celeb=0.8977 yt=0.9771
+[tam s44] epoch 9/12 83s kayıp=0.4188 val AUC=0.9297 celeb=0.9040 yt=0.9832
+[tam s44] epoch 10/12 83s kayıp=0.4127 val AUC=0.9282 celeb=0.9029 yt=0.9812
+[tam s44] KOSU BITTI en iyi epoch=6 val AUC(TTA)=0.9317
+--- 12/12 yuz tohum 44 (deneme 1) 14:53
+Dataset oluşturuldu: data/processed/face_train_metadata.csv
+Kullanılabilir video: 4807
+Dataset oluşturuldu: data/processed/face_val_metadata.csv
+Kullanılabilir video: 1203
+Dataset oluşturuldu: data/processed/face_test_metadata.csv
+Kullanılabilir video: 518
+[yuz s44] epoch 1/12 175s kayıp=0.5335 val AUC=0.9837 celeb=0.9799 yt=0.9916 *
+[yuz s44] epoch 2/12 83s kayıp=0.3965 val AUC=0.9931 celeb=0.9938 yt=0.9916 *
+[yuz s44] epoch 3/12 83s kayıp=0.3504 val AUC=0.9948 celeb=0.9950 yt=0.9946 *
+[yuz s44] epoch 4/12 83s kayıp=0.3383 val AUC=0.9948 celeb=0.9963 yt=0.9917 *
+[yuz s44] epoch 5/12 82s kayıp=0.3282 val AUC=0.9963 celeb=0.9969 yt=0.9949 *
+[yuz s44] epoch 6/12 82s kayıp=0.3205 val AUC=0.9980 celeb=0.9983 yt=0.9975 *
+[yuz s44] epoch 7/12 82s kayıp=0.3105 val AUC=0.9969 celeb=0.9987 yt=0.9932
+[yuz s44] epoch 8/12 65s kayıp=0.3056 val AUC=0.9983 celeb=0.9984 yt=0.9981 *
+[yuz s44] epoch 9/12 57s kayıp=0.3040 val AUC=0.9985 celeb=0.9989 yt=0.9978 *
+[yuz s44] epoch 10/12 56s kayıp=0.3031 val AUC=0.9982 celeb=0.9991 yt=0.9964 *
+[yuz s44] epoch 11/12 58s kayıp=0.3010 val AUC=0.9980 celeb=0.9994 yt=0.9952 *
+[yuz s44] epoch 12/12 77s kayıp=0.2998 val AUC=0.9973 celeb=0.9994 yt=0.9930
+[yuz s44] KOSU BITTI en iyi epoch=11 val AUC(TTA)=0.9989
+HEPSI BITTI

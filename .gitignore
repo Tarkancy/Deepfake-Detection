@@ -1,0 +1,54 @@
+# Python & virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw & extracted frame datasets (large binary files)
+data/raw/
+data/processed/frames/
+data/processed/validation_frames/
+data/processed/face_frames/
+data/processed/extracted_frames/
+data/processed/first_frame.jpg
+data/processed/sface_embeddings.npz
+
+# Model weights: only the ones the app and README use are tracked
+*.pth
+!models/best_model_face.pth
+!models/best_model_face_unseen_id.pth
+!models/best_model_balanced.pth
+archive/
+
+# Experiment face frames and run locks
+deneyler_*/**/kareler/
+*.lock
+
+# Dataset media and figures that show dataset faces
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.jpg
+*.jpeg
+models/gradcam_comparison.png
+
+# Reports (kept local)
+*.docx
+*.pdf
+*.tex
+bitirme_raporu/
+
+# Secrets
+.env
+.env.*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

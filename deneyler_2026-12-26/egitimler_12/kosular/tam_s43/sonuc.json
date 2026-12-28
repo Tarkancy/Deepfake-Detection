@@ -1,0 +1,10 @@
+{
+ "kol": "tam",
+ "tohum": 43,
+ "en_iyi_epoch": 9,
+ "epoch_sayisi": 12,
+ "esik": 0.7399999999999997,
+ "val_dengeli": 0.8840616744766432,
+ "val_auc_tta": 0.9424904753687061,
+ "vram_gb": 1.85697024
+}

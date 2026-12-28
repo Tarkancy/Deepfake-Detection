@@ -1,0 +1,114 @@
+Dataset oluşturuldu: data/processed/face_val_metadata.csv
+Kullanılabilir video: 1203
+{
+ "model": "ana",
+ "set": "dogrulama",
+ "n": 1203,
+ "n_kume": 1203,
+ "auc_sirali": 0.9989712070727854,
+ "auc_ters": 0.999030943436301,
+ "auc_karisik_ort": 0.9983601372608887,
+ "auc_karisik_min": 0.9920019646626224,
+ "auc_karisik_max": 0.9995486585867703,
+ "dogruluk_sirali": 0.9908561928512053,
+ "dogruluk_karisik_ort": 0.9901620947630922,
+ "dengeli_sirali": 0.9856665914430978,
+ "dengeli_karisik_ort": 0.9877434920550635,
+ "ort_mutlak_olasilik_farki": 0.008361328393220901,
+ "maks_olasilik_farki": 0.814987063407898,
+ "karari_degisen_video_ort": 8.225,
+ "auc_fark": 0.0006110698118967361,
+ "auc_fark_ga95_alt": -0.00041492279525454366,
+ "auc_fark_ga95_ust": 0.0018019364243608753
+}
+Dataset oluşturuldu: data/processed/face_test_metadata.csv
+Kullanılabilir video: 518
+{
+ "model": "ana",
+ "set": "test",
+ "n": 518,
+ "n_kume": 124,
+ "auc_sirali": 0.9835426305353602,
+ "auc_ters": 0.9918869795109055,
+ "auc_karisik_ort": 0.9917984137475215,
+ "auc_karisik_min": 0.9820555188367482,
+ "auc_karisik_max": 0.998512888301388,
+ "dogruluk_sirali": 0.9787644787644788,
+ "dogruluk_karisik_ort": 0.9776833976833976,
+ "dengeli_sirali": 0.9771315267680105,
+ "dengeli_karisik_ort": 0.9770842696629214,
+ "ort_mutlak_olasilik_farki": 0.012485860846936703,
+ "maks_olasilik_farki": 0.8452742695808411,
+ "karari_degisen_video_ort": 5.96,
+ "auc_fark": -0.00825578321216136,
+ "auc_fark_ga95_alt": -0.02111193104754829,
+ "auc_fark_ga95_ust": 0.00038667695656219065
+}
+Dataset oluşturuldu: data/processed/face_val_unseen_id.csv
+Kullanılabilir video: 830
+{
+ "model": "kisi_ayrik",
+ "set": "dogrulama",
+ "n": 830,
+ "n_kume": 830,
+ "auc_sirali": 0.9974103843587216,
+ "auc_ters": 0.9912949074212407,
+ "auc_karisik_ort": 0.995414562603958,
+ "auc_karisik_min": 0.9904881425483809,
+ "auc_karisik_max": 0.9982569894722164,
+ "dogruluk_sirali": 0.9698795180722891,
+ "dogruluk_karisik_ort": 0.9718493975903614,
+ "dengeli_sirali": 0.971021204968078,
+ "dengeli_karisik_ort": 0.9730189191342714,
+ "ort_mutlak_olasilik_farki": 0.01935756765305996,
+ "maks_olasilik_farki": 0.8095933794975281,
+ "karari_degisen_video_ort": 15.475,
+ "auc_fark": 0.001995821754763649,
+ "auc_fark_ga95_alt": -0.0005199167704602852,
+ "auc_fark_ga95_ust": 0.005584801308803904
+}
+Dataset oluşturuldu: data/processed/face_test_metadata.csv
+Kullanılabilir video: 518
+{
+ "model": "kisi_ayrik",
+ "set": "test",
+ "n": 518,
+ "n_kume": 124,
+ "auc_sirali": 0.9915895571711831,
+ "auc_ters": 0.9947290152015863,
+ "auc_karisik_ort": 0.9929267184401851,
+ "auc_karisik_min": 0.9865994712491738,
+ "auc_karisik_max": 0.9968770654329149,
+ "dogruluk_sirali": 0.9633204633204633,
+ "dogruluk_karisik_ort": 0.9602220077220076,
+ "dengeli_sirali": 0.9613516192994052,
+ "dengeli_karisik_ort": 0.9597408294778585,
+ "ort_mutlak_olasilik_farki": 0.018443096429109573,
+ "maks_olasilik_farki": 0.8198269009590149,
+ "karari_degisen_video_ort": 9.005,
+ "auc_fark": -0.001337161269001963,
+ "auc_fark_ga95_alt": -0.003653055650643744,
+ "auc_fark_ga95_ust": 0.001449530364852366
+}
+{
+ "model": "topluluk",
+ "set": "test",
+ "n": 518,
+ "n_kume": 124,
+ "auc_sirali": 0.9952742894910773,
+ "auc_ters": 0.996645736946464,
+ "auc_karisik_ort": 0.9968184897554528,
+ "auc_karisik_min": 0.9917547918043621,
+ "auc_karisik_max": 0.9983807005948447,
+ "dogruluk_sirali": 0.974903474903475,
+ "dogruluk_karisik_ort": 0.9744401544401545,
+ "dengeli_sirali": 0.9741903502974223,
+ "dengeli_karisik_ort": 0.9744062293456708,
+ "ort_mutlak_olasilik_farki": 0.0142566142603755,
+ "maks_olasilik_farki": 0.6889947652816772,
+ "karari_degisen_video_ort": 5.84,
+ "auc_fark": -0.001544200264375517,
+ "auc_fark_ga95_alt": -0.004395088720775231,
+ "auc_fark_ga95_ust": 0.0006528119592112299
+}
+Önceki koşuyla en büyük fark (sıralı): 3.38813201904431e-05 4.8754331665068484e-05 | etiket uyumu: True

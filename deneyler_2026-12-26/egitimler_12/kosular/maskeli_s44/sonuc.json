@@ -1,0 +1,10 @@
+{
+ "kol": "maskeli",
+ "tohum": 44,
+ "en_iyi_epoch": 3,
+ "epoch_sayisi": 7,
+ "esik": 0.3999999999999998,
+ "val_dengeli": 0.6508840981800321,
+ "val_auc_tta": 0.6201530578380746,
+ "vram_gb": 1.85697024
+}
