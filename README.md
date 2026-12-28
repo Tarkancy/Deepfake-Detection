@@ -1,18 +1,41 @@
 # Deepfake Video Detection (YuNet Face-Crop + EfficientNet-B0 + LSTM)
 
-Celeb-DF tabanlı deepfake video tespit projesi. Videolardan OpenCV **YuNet** ile yüz kırpma (1:1 kare, %25 margin), video-tutarlı veri artırma (augmentation), kısmen eğitime açık **EfficientNet-B0** öznitelik çıkarıcı ve **mean-pooled 2 katmanlı LSTM** mimarisini kullanır.
+Celeb-DF tabanlı deepfake video tespit projesi. Videolardan OpenCV **YuNet** ile yüz kırpma (1:1 kare, %25 margin), video-tutarlı veri artırma (augmentation), kısmen eğitime açık **EfficientNet-B0** öznitelik çıkarıcı ve **mean-pooled 2 katmanlı LSTM** mimarisini kullanır. Sonraki deneylerde LSTM'in düz ortalamaya göre ek katkı sağlamadığı görüldü (bkz. [Test Sonuçları](#test-sonuçları-arka-plan-ve-lstm-deneyleri)).
 
 ---
 
-## Performans Karşılaştırması
+## İlk Modellerin Doğrulama Sonuçları
+
+Bu tablo **doğrulama** setlerinden gelir; test sonuçları bir sonraki bölümdedir. Rastgele split'te aynı kişiler hem eğitimde hem doğrulamada bulunabildiği için o satırdaki değerler iyimser olabilir.
 
 | Deney / Model | Doğrulama Seti | Genel Accuracy | Balanced Acc (@0.50) | Genel ROC-AUC | `Celeb-real vs Fake` AUC | `Celeb-real` Recall | `YouTube-real` Recall | `Fake` Recall |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | **Baseline (Full-Frame)** — `best_model_balanced.pth` | 1.203 video (rastgele split) | %80.88 | %65.07 | 0.7065 | 0.6021 | %25.00 | %84.78 | %85.77 |
 | **Face-Crop CNN-LSTM** — `best_model_face.pth` | 1.203 video (rastgele split) | **%99.00** | **%98.21** *(0.79'da %98.99)* | **0.9988** | **0.9990** | **%96.88** | **%97.83** | **%99.25** |
-| **Face-Crop (Kişi-Ayrık / Unseen-Celebrity)** — `best_model_face_unseen_id.pth` | 830 video (12 unseen ünlü) | **%96.39** | **%96.20** *(0.64'te %96.93)* | **0.9966** | **0.9961** | **%95.00** | **%97.87** | **%96.49** |
+| **Face-Crop (Kişi-Ayrık / Unseen-Celebrity)** — `best_model_face_unseen_id.pth` | 830 video (12 kişi kümesi) | **%96.39** | **%96.20** *(0.64'te %96.93)* | **0.9966** | **0.9961** | **%95.00** | **%97.87** | **%96.49** |
 
-> **Temel Bulgu:** Yüz kırpma olmadan eğitilen baseline model, arka plan/stüdyo kestirmesi öğrendiği için `Celeb-real` videolarının %75'ini sahte sanıyordu (`Grad-CAM` analizinde doğrudan arka plan logolarına baktığı görüldü). Yüz kırpma + veri artırma + `BATCH_SIZE=16` + `mean` pooling sonrası model yüz manipülasyon bölgelerine odaklandı ve eğitimde hiç görmediği 12 ünlü üzerinde dahi **`0.9961`** `Celeb-real vs Fake` ROC-AUC elde etti.
+Kişi-ayrık split, SFace yüz benzerliğine dayalı otomatik kümelemeyle kuruldu; kümeler elle doğrulanmadı.
+
+---
+
+## Test Sonuçları: Arka Plan ve LSTM Deneyleri
+
+Dört kol, üçer tohumla (42, 43, 44) aynı tarifle eğitildi. Analiz planı eğitimlerden önce yazıldı; epoch ve eşik yalnızca doğrulama setinde seçildi. Test seti 518 videodur (340 sahte, 108 Celeb-real, 70 YouTube-real). Değerler üç tohumun ROC-AUC ortalaması, parantez içi kişi bazlı bootstrap ile %95 güven aralığıdır.
+
+| Girdi / Model | Genel | YouTube-real vs Fake | Celeb-real vs Fake |
+|---|---:|---:|---:|
+| Yüzü kapatılmış kare, CNN + LSTM | 0,646 (0,600-0,694) | 0,861 (0,801-0,912) | 0,507 (0,461-0,550) |
+| Tam kare, CNN + LSTM | 0,895 (0,862-0,927) | 0,962 (0,932-0,987) | 0,852 (0,802-0,896) |
+| Yalnız yüz, CNN + LSTM | 0,991 (0,982-0,998) | 0,994 (0,982-1,000) | 0,990 (0,977-0,998) |
+| **Yalnız yüz, CNN + düz ortalama (LSTM yok)** | **0,997 (0,994-1,000)** | **0,999 (0,997-1,000)** | **0,996 (0,991-1,000)** |
+
+- **LSTM katkı sağlamadı.** LSTM'li model, kare özelliklerinin düz ortalamasını alan modelden AUC olarak 0,006 daha düşük kaldı (%95 GA: -0,013 ile -0,001). Fark küçüktür ve karar düzeyinde (McNemar) hiçbir tohumda gösterilemedi. Karelerin sırasını karıştırmak da sonucu anlamlı biçimde değiştirmedi; modelin zamansal bir ipucu kullandığına dair kanıt yoktur.
+- **Yüz dışındaki alan YouTube-real videolarını ele veriyor.** Yüz kapatıldığında bile model YouTube-real videolarını sahtelerden 0,861 AUC ile ayırdı; Celeb-real videolarında ise şans düzeyinde kaldı (0,507). Tek bir genel skor bu nedenle yanıltıcı olabilir.
+- **Yüz kırpma tam kareden daha iyi sonuç verdi** (AUC farkı 0,096; %95 GA: 0,065-0,128). Bu farkın bir kısmı yüzün daha yüksek çözünürlükte görünmesinden kaynaklanabilir.
+
+Ayrıntılar: [`SONUCLAR.md`](deneyler_2026-12-26/egitimler_12/SONUCLAR.md), [`ANALIZ_PLANI.md`](deneyler_2026-12-26/egitimler_12/ANALIZ_PLANI.md), [`kare_karistirma/`](deneyler_2026-12-26/kare_karistirma/).
+
+> **Not:** `app.py`, `predict_video.py` ve `predict_test.py` hâlâ ilk eğitilen LSTM'li modelleri kullanır. LSTM'siz modelin ağırlıkları bu depoda yoktur; `egit.py --kol yuz_ort` ile yeniden eğitilebilir.
 
 ---
 
@@ -27,6 +50,12 @@ pip install -r requirements.txt
 Gerekli OpenCV Zoo yüz modelleri (`models/` klasöründe bulunur):
 - `models/face_detection_yunet_2023mar.onnx` (YuNet yüz dedektörü)
 - `models/face_recognition_sface_2021dec.onnx` (SFace kimlik embedding modeli)
+
+---
+
+## Veri Seti
+
+Celeb-DF videoları ve bunlardan çıkarılan yüz kareleri bu depoda **yoktur**. Eğitim ve değerlendirme adımları için veri setini kendi kaynağından edinip `data/raw/deep-fake-dataset/` altına, `Celeb-real`, `Celeb-Youtube-fake`, `YouTube-real` ve `test` klasörleriyle yerleştirin. Web arayüzü ve tek video tahmini veri seti olmadan, depodaki modellerle çalışır.
 
 ---
 
@@ -87,7 +116,7 @@ Opsiyonel parametreler: `--model`, `--threshold 0.79`, `--no-tta`, `--save-crops
 ```powershell
 python src\predict_test.py --batch-size 16
 ```
-İki bağımsız model (`best_model_face.pth` + `best_model_face_unseen_id.pth`) ve TTA ortalamasıyla 518 test videosunu tahmin eder (**%97.49 sınıf uyumu**, **0.9619 korelasyon**, `176 Gerçek / 342 Sahte`). Çıktılar: `data/processed/submission_face_ensemble.csv` ve `data/processed/test_predictions_ensemble_detailed.csv`.
+İki bağımsız model (`best_model_face.pth` + `best_model_face_unseen_id.pth`) ve TTA ortalamasıyla 518 test videosunu tahmin eder (`176 Gerçek / 342 Sahte`). İki model videoların %97.49'unda aynı kararı verir (olasılık korelasyonu 0.9619); bu değer doğruluk değildir. Dosya adlarından çıkarılan etiketlere göre topluluk 518 videonun 506'sını doğru sınıflandırır (%97.68, eşik 0.42). Çıktılar: `data/processed/submission_face_ensemble.csv` ve `data/processed/test_predictions_ensemble_detailed.csv`.
 
 ---
 
@@ -99,7 +128,6 @@ Deepfake-Detection/
 ├── .gitignore
 ├── requirements.txt
 ├── README.md
-├── Deepfake_Detection_Gelisme_Raporu.docx
 ├── src/
 │   ├── prepare_dataset.py           # Ham videolardan metadata CSV üretimi
 │   ├── split_dataset.py             # İlk 80/20 stratify video bölünmesi
@@ -119,14 +147,16 @@ Deepfake-Detection/
 │   ├── best_model_face_unseen_id.pth# Kişi-ayrık doğrulama modeli
 │   ├── best_model_balanced.pth      # Korunan eski full-frame baseline modeli
 │   ├── confusion_matrix_face.png    # Yeni model confusion matrix
-│   ├── gradcam_comparison.png       # Eski vs yeni model Grad-CAM karşılaştırması
 │   └── face_detection_yunet_2023mar.onnx / face_recognition_sface_2021dec.onnx
-├── archive/                         # Arşivlenen eski/çelişkili kopyalar
-└── data/processed/                  # Metadata CSV'leri, yüz kareleri ve tahmin çıktıları
+├── deneyler_2026-12-26/             # Arka plan, LSTM ve kare karıştırma deneyleri (kod + sonuçlar)
+├── yeniden_calistirma_2026-12-26/   # Test tahminlerinin ham videolardan yeniden üretimi
+└── data/processed/                  # Metadata CSV'leri ve tahmin çıktıları (yüz kareleri dahil değil)
 ```
 
 ---
 
 ## Kapsam ve Sınırlılıklar
-- Model **Celeb-DF** (yüz değiştirme / face-swap) veri seti üzerinde eğitilmiştir; bu alanda yüksek doğruluk sağlar.
+- Model **Celeb-DF** (yüz değiştirme / face-swap) veri seti üzerinde eğitilmiştir; sonuçlar yalnızca bu veri seti için geçerlidir, başka veri setlerinde sınanmamıştır.
+- Test etiketleri dosya adlarından çıkarılmıştır, resmi Celeb-DF test listesiyle henüz doğrulanmamıştır.
+- Güven aralıkları eğitim tohumu değişkenliğini kapsamaz (yalnızca 3 tohum).
 - Sıfırdan üretilen modern diffusion / text-to-video (Sora, Kling, Veo vb.) içerikleri veya yüz içermeyen sahneler eğitim dağılımının dışındadır; bu tür içerikler için çok-kaynaklı ek eğitim verisi gerekir.
